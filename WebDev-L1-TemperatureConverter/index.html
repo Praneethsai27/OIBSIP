@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="calci.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Temperature Converter</h1>
+
+        <input
+            type="number"
+            id="temperature"
+            placeholder="Enter Temperature"
+        >
+
+        
+        <select id="unit">
+           <option value="cToF">Celsius(°c)→ Fahrenheit(°f)</option>
+           <option value="fToC">Fahrenheit(°f) → Celsius(°c)</option>
+           <option value="cToK">Celsius(°c) → Kelvin(K)</option>
+           <option value="kToC">Kelvin(K) → Celsius(°c)</option>
+           <option value="fToK">Fahrenheit(°f) → Kelvin(K)</option>
+           <option value="kToF">Kelvin(K) → Fahrenheit(°f)</option>
+        </select>
+
+        <button onclick="convertTemperature()">
+            Convert
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+    <script src="calci.js"></script>
+</body>
+</html>
